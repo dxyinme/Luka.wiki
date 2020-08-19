@@ -5,4 +5,4 @@
 
 ### [前瞻](https://github.com/dxyinme/Luka/wiki/前瞻)
 ### [系统设计思路](https://github.com/dxyinme/Luka/wiki/系统设计思路)
-### [系统细节架构](xxx)
+### [实时视频实现方案](xxx)
